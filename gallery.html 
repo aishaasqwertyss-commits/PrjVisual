@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to Main Content</a>
+
+<nav>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+</nav>
+
+<main id="main">
+    <h1 class="page-title">Visual Gallery</h1>
+
+    <div class="grid-gallery">
+        <img src="https://picsum.photos/id/1025/600/400" alt="Dog portrait">
+        <img src="https://picsum.photos/id/1039/600/400" alt="Forest fog">
+        <img src="https://picsum.photos/id/1040/600/400" alt="Ocean sunset">
+        <img src="https://picsum.photos/id/1057/600/400" alt="Modern bridge">
+        <img src="https://picsum.photos/id/1069/600/400" alt="City skyline at night">
+    </div>
+</main>
+
+<footer>
+    <p>© 2026 Elevate</p>
+</footer>
+
+</body>
+</html>
